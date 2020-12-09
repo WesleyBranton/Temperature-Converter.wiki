@@ -2,6 +2,6 @@ Starting in version 2.0, this browser extension now tries to automatically conve
 
 As this feature is still new, there may be some issues on certain websites. Some websites will not convert certain temperatures because of how the website was coded. However, the regular process of highlighting the temperature and converting it from the context menu should still work on those temperatures.
 
-Another potential problem on websites could be with websites that already provide a converted number. For example, if a website says "0*C (32*F)" that may be automatically converted to "0*C (32*F) (32*F (0*C))". I'm actively working on an efficient and reliable way to have the extension detect when a conversion was already provided by a website, but since there are a lot of different ways that websites display, it may take some time for an accurate solution to be created.
+Another potential problem on websites could be with websites that already provide a converted number. For example, if a website says "0°C (32°F)" that may be automatically converted to "0°C (32°F) (32°F (0°C))". I'm actively working on an efficient and reliable way to have the extension detect when a conversion was already provided by a website, but since there are a lot of different ways that websites display, it may take some time for an accurate solution to be created.
 
 If you find a website that doesn't display properly, please file a bug report in the issues section of the Github repository with a link to the website so that I can look at it for myself. Thanks.
